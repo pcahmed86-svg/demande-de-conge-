@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Formulaire de Demande de Congé Dynamique",
+  "description": "Une application web élégante pour créer, générer et soumettre des demandes de congé. L'application utilise l'API Gemini pour générer automatiquement des justifications professionnelles.",
+  "requestFramePermissions": []
+}
